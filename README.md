@@ -1,10 +1,15 @@
 # Aplat
 
-A graphic style for the web: large flat colours, very bold titles, geometric characters with big eyes. Lively, crisp, a little funny. No gradients, no blur. *Aplat* is the French word for a flat area of colour.
+A graphic style for any website or app: large flat colours, very bold titles, and drawings with big eyes, whether people, animals or things. Lively, crisp, a little funny. No gradients, no blur. *Aplat* is the French word for a flat area of colour.
 
-[![Example website made with Aplat: a bike repair workshop with a mechanic, a red bike and a dog in its basket, above four pastel cards](docs/preview.png)](examples/workshop.html)
+![Aplat at a glance: a website with a plant, a book and a cup with big eyes, a phone app, a table, cards, characters, buttons, fields and the palette](docs/preview.png)
 
-Open `index.html` to see everything, and `examples/workshop.html` for a complete site.
+It suits any subject: a shop, an app, a school, a tool, a poster. `index.html` shows every part, and two full pages show the range:
+
+| Example | Kind of page |
+|---|---|
+| [`examples/workshop.html`](examples/workshop.html) | A showcase site: a large scene, prices, an estimate, a booking |
+| [`examples/household.html`](examples/household.html) | An everyday app: tabs, lists, a table, one small drawing |
 
 ## Use it
 
@@ -18,13 +23,14 @@ Copy `aplat.css` into your project. The theme follows the device, or is forced w
 | File | Role |
 |---|---|
 | `aplat.css` | Single source of colours, fonts, shapes and components |
-| `illustrations/` | Six reusable drawings, and models for the next ones |
+| `illustrations/` | Eleven reusable drawings, and models for the next ones |
 | `eyes.js` | Eye movement, for an SVG written inline in the page |
 | `scripts/check.mjs` | Contrasts, and colours outside the palette |
+| `docs/preview.html` | Source of the image above |
 
 ## Compose a page
 
-- **The drawing carries the page.** One large drawing on the first screen; without it the style turns ordinary.
+- **The drawing carries the page.** One large drawing on the first screen; without it the style turns ordinary. In an app, a small one next to the title is enough.
 - **Full-width bands**: `bg`, `bg-2`, then at least one large indigo `block`.
 - **One giant element per screen**: a figure or a title. Everything else stays calm.
 - **The `action` red is reserved** for the primary action and for small touches in drawings.
@@ -33,7 +39,9 @@ Copy `aplat.css` into your project. The theme follows the device, or is forced w
 
 ## Draw
 
-Everything is SVG, built from simple shapes, with the palette colours and a few neighbouring tints for skin, metal and shadows.
+Draw your own subject: the files in `illustrations/` are models, not mascots. No character in your subject? Take its most ordinary object, a cup, a book, a plant, and give it eyes.
+
+Everything is SVG, built from simple shapes, with the palette colours and a few neighbouring tints for skin, leaves, metal and shadows.
 
 1. **Background** in `sky`, with a darker plane on the right (`#a6d3e2`) and two slanted white reflections at 28%.
 2. **Figure** facing us, cropped by the bottom of the frame, filling almost the full height. No overall outline, no gradient.
@@ -47,9 +55,9 @@ Vary ages, skin tones and looks. Do not draw a real person without their consent
 ## Avoid
 
 - Gradients, blur, frosted glass, soft shadows, emoji in place of drawings.
-- A page with no drawn character or object.
+- A page with no drawn character or object, or a stock drawing unrelated to the subject.
 - `marker` for text: its contrast is too low. Write errors in `error`.
-- A serious or very high-end subject: the palette is too cheerful.
+- Mourning, illness, luxury: the palette is too cheerful for them. That is a matter of tone, not of field: a bank or a clinic can use it if it wants to sound light.
 
 ## Before you ship
 

@@ -4,24 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aplat</title>
+<link rel="icon" href="data:,">
 <link href="aplat.css" rel="stylesheet">
 <style>
-.lineup{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:26px solid var(--block)}
+.lineup{display:grid;grid-template-columns:repeat(9,minmax(0,1fr))}
 .lineup img{display:block;width:100%}
 .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:28px}
 .swatches div{min-height:120px;padding:14px;border:2px solid var(--line);border-radius:var(--r-card);display:flex;flex-direction:column;justify-content:flex-end;font-weight:700}
 .stack{display:grid;gap:22px;margin-top:28px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,64px);margin-top:28px;align-items:start}
 h3.t{margin-bottom:14px}
-@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}.lineup{grid-template-columns:repeat(3,minmax(0,1fr))}.lineup img:nth-child(n+4){display:none}}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}.lineup{grid-template-columns:repeat(3,minmax(0,1fr))}.lineup img:nth-child(n+10){display:none}}
 </style>
 </head>
 <body>
-<header class="block site-header"><div class="container"><strong>Aplat</strong><a href="#colours">Colours</a><a href="#elements">Elements</a><a href="examples/workshop.html">Full example</a></div></header>
+<header class="block site-header"><div class="container"><strong>Aplat</strong><a href="#colours">Colours</a><a href="#elements">Elements</a><a href="examples/workshop.html">A site</a><a href="examples/household.html">An app</a></div></header>
 <main>
-<div class="lineup"><img src="illustrations/robot.svg" alt="Robot wearing a tie"><img src="illustrations/planet.svg" alt="One-eyed planet"><img src="illustrations/jobseeker.svg" alt="Tired young person behind a pile of papers"><img src="illustrations/pig.svg" alt="Pig with a monocle"><img src="illustrations/archivist.svg" alt="Archivist with red glasses"></div>
-<section class="band"><div class="container"><h1>Flat colours, big titles, big eyes</h1><p style="margin-top:20px;font-size:19px">Every element of the style on one page. The rules are in README.md, the values in aplat.css.</p></div></section>
-
+<section class="hero"><div><h1>Flat colours, big titles, big eyes</h1><p>One style for any site or app. Whatever your subject is, draw it, and give it eyes.</p><div class="actions"><a class="btn primary" href="#elements">See the elements</a><a class="btn" href="#colours">Colours</a></div></div><img src="illustrations/still-life.svg" alt="A plant, a book and a cup with big eyes on a yellow table, under a smiling sun"></section>
+<section class="band"><div class="container"><h2>People, animals, things</h2><p style="margin:14px 0 28px">Everyday objects work as well as characters. Each one has one expression and one accessory.</p></div><div class="lineup"><img src="illustrations/sun.svg" alt="Smiling sun"><img src="illustrations/plant.svg" alt="Potted plant with eyes"><img src="illustrations/cup.svg" alt="Cheerful cup of coffee"><img src="illustrations/book.svg" alt="Grumpy book"><img src="illustrations/planet.svg" alt="One-eyed planet"><img src="illustrations/robot.svg" alt="Robot wearing a tie"><img src="illustrations/archivist.svg" alt="Woman with red glasses"><img src="illustrations/pig.svg" alt="Pig with a monocle"><img src="illustrations/jobseeker.svg" alt="Tired young person behind a pile of papers"></div></section>
 <section class="band band-alt" id="colours"><div class="container"><h2>Colours</h2><div class="swatches" id="nu"></div></div></section>
 
 <section class="band"><div class="container"><h2>Typography</h2><div class="stack">
@@ -53,12 +53,18 @@ h3.t{margin-bottom:14px}
 </div>
 <article class="card feature" style="margin-top:28px;max-width:520px"><strong>Feature card</strong><div class="giant">€35</div><dl class="details"><div><dt>The result of the page</dt><dd class="data">Only 1</dd></div><div><dt>Detail</dt><dd class="data">45 min</dd></div></dl></article></div></section>
 
+<section class="band band-alt"><div class="container"><h2>App parts</h2><div class="stack">
+<div class="tabs" id="tb"><button aria-pressed="true">Today</button><button aria-pressed="false">Week</button><button aria-pressed="false">Everyone</button></div>
+<div class="panel"><table class="table cards-s"><thead><tr><th>Name</th><th>Status</th><th class="end">Value</th></tr></thead><tbody><tr><td>First row</td><td>On track</td><td class="end data">420</td></tr><tr><td>Second row</td><td class="error">Late</td><td class="end data">95</td></tr><tr><td>Third row</td><td><span class="tag">New</span></td><td class="end data">310</td></tr></tbody></table></div>
+<div class="actions"><div class="toast">Saved <button>Undo</button></div><img class="face" src="illustrations/archivist.svg" alt=""><img class="face" src="illustrations/robot.svg" alt=""></div>
+</div></div></section>
+
 <section class="block band"><div class="container"><h2>Bars</h2><div class="bars" style="margin-top:28px"><div><span>First</span><u style="width:28%"></u><b>28</b></div><div><span>Second</span><u style="width:54%"></u><b>54</b></div><div><span>Third</span><u style="width:100%"></u><b>100</b></div></div></div></section>
 </main>
 <footer class="block site-footer"><div class="container"><strong>Aplat</strong><span>Sample values</span></div></footer>
 <script>
 document.getElementById('nu').innerHTML=[['bg','ink'],['bg-2','ink'],['block','on-block'],['action','on-action'],['yellow','on-pastel'],['yellow-soft','on-pastel'],['sky','on-pastel'],['peach','on-pastel'],['lilac','on-pastel'],['violet','on-action']].map(c=>`<div style="background:var(--${c[0]});color:var(--${c[1]})">--${c[0]}</div>`).join('');
-document.getElementById('ch').onclick=e=>{const b=e.target.closest('button');if(b)for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b)};
+for(const i of ['ch','tb'])document.getElementById(i).onclick=e=>{const b=e.target.closest('button');if(b)for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b)};
 </script>
 </body>
 </html>

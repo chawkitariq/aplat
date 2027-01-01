@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220">
+<path d="M0 0h200v220H0z" fill="#bfe3ee"/>
+<path d="M130 0h70v220h-20z" fill="#a6d3e2"/>
+<g fill="#ff8a5c"><path d="M90 42L100 10l10 32z" transform="rotate(0 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(30 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(60 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(90 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(120 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(150 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(180 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(210 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(240 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(270 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(300 100 108)"/><path d="M90 42L100 10l10 32z" transform="rotate(330 100 108)"/></g>
+<circle cx="100" cy="108" r="62" fill="#ffd447"/><path d="M100 46a62 62 0 0 1 0 124q40-16 40-62t-40-62z" fill="#e5b42a"/>
+<circle cx="80" cy="102" r="15" fill="#fff"/>
+<circle class="pu" cx="80" cy="102" r="7.5" fill="#1f1b63"/>
+<circle cx="120" cy="102" r="15" fill="#fff"/>
+<circle class="pu" cx="120" cy="102" r="7.5" fill="#1f1b63"/>
+<path d="M64 90h32v10H64zM104 90h32v10h-32z" fill="#e5b42a"/><path d="M84 132q16 16 32 0" fill="none" stroke="#1f1b63" stroke-width="5" stroke-linecap="round"/>
+<path d="M14 0h30L0 110V34zM62 0h12L0 186v-32z" fill="#fff" opacity=".28"/>
+</svg>

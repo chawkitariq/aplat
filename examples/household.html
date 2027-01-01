@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flat Three: a shared household app</title>
+<link rel="icon" href="data:,">
+<link href="../aplat.css" rel="stylesheet">
+<style>
+.top{padding-block:clamp(26px,4vw,52px) 0;display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:20px;align-items:end}
+.top img{display:block;width:100%}
+.top h1{padding-bottom:clamp(20px,3vw,40px)}
+.main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start;padding-block:32px 64px}
+.stack{display:grid;gap:20px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.row.off{opacity:.75;text-decoration:line-through}
+.add{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end}
+.who{display:flex;align-items:center;gap:14px}.who .face{width:56px;height:56px}
+@media(max-width:800px){.main{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr) 120px}}
+</style>
+</head>
+<body>
+<header class="block site-header"><div class="container"><strong>Flat Three</strong><span class="led" id="left"></span></div></header>
+<main class="container">
+<section class="top"><h1 id="title" aria-live="polite"></h1><img src="../illustrations/plant.svg" alt="A potted plant looking at you, waiting for water"></section>
+<div class="tabs" id="tabs"><button aria-pressed="true">Chores</button><button aria-pressed="false">Shopping</button><button aria-pressed="false">Money</button></div>
+<div class="main"><section class="stack" id="view"></section>
+<aside class="stack">
+<article class="card feature"><strong>In the jar</strong><div class="giant" id="jar">€64</div><p>For the things nobody wants to pay alone.</p></article>
+<article class="card sky"><h3>This week's cook</h3><div class="who"><img class="face" src="../illustrations/archivist.svg" alt=""><p><b>Odile</b><br>Lentils, again</p></div></article>
+<p class="note">Example app with made-up people. Nothing is saved.</p>
+</aside></div>
+</main>
+<script>
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const D={Chores:[['Water the plant','It is staring at you','Kit'],['Take out the glass','Before the lorry, at 8','Odile'],['Clean the oven','Nobody knows how it happened','Ravi'],['Change the hall bulb','Ladder is behind the door','Kit',1]],Shopping:[['Coffee','The good one','All'],['Dish soap','Two bottles','Ravi'],['Lemons','Four','Odile',1]]},
+M=[['Internet','Kit',32],['Olive oil','Ravi',11],['New kettle','Odile',28],['Birthday cake','Kit',19]];
+let tab='Chores';
+function draw(){
+  const n=D.Chores.filter(c=>!c[3]).length;$('left').textContent=n+' LEFT';
+  $('title').textContent=n?`${['','One thing','Two things','Three things','Four things'][n]||n+' things'} left, and the plant knows`:'All done. The plant is impressed';
+  for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.textContent===tab);
+  $('view').innerHTML=tab==='Money'?`<div class="panel"><div class="head"><h2>Who paid what</h2><span class="data">€${M.reduce((a,m)=>a+m[2],0)}</span></div><table class="table cards-s" style="margin-top:14px"><thead><tr><th>What</th><th>Who</th><th class="end">Amount</th></tr></thead><tbody>${M.map(m=>`<tr><td>${m[0]}</td><td>${m[1]}</td><td class="end data">€${m[2]}</td></tr>`).join('')}</tbody></table></div>`
+  :`<div>${D[tab].map((c,i)=>`<label class="row ${c[3]?'off':''}"><input type="checkbox" data-i="${i}" ${c[3]?'checked':''}><span>${esc(c[0])}<small>${esc(c[1])}</small></span><span class="data">${c[2]}</span></label>`).join('')}</div><form class="add" id="add"><label class="field">Add to ${tab.toLowerCase()}<input id="what" required maxlength="40" autocomplete="off"></label><button class="btn primary">Add</button></form>`;
+}
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){tab=b.textContent;draw()}};
+$('view').onchange=e=>{const i=e.target.dataset.i;if(i){D[tab][i][3]=e.target.checked;draw();document.querySelector(`[data-i="${i}"]`).focus()}};
+$('view').onsubmit=e=>{e.preventDefault();D[tab].push([$('what').value,'Just added','All']);draw();$('what').focus()};
+draw();
+</script>
+</body>
+</html>

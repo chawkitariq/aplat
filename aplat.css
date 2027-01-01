@@ -103,6 +103,28 @@ input:is([type=checkbox],[type=radio]){width:24px;height:24px;margin:0;accent-co
 .bars u{display:block;height:34px;background:var(--yellow);transition:width .2s}
 .bars b{font-size:20px;font-weight:900}
 
+/* App parts */
+.tabs{display:flex;gap:4px;border-bottom:3px solid var(--ink);overflow-x:auto}
+.tabs button{flex:none;min-height:46px;padding:9px 18px 6px;border:0;border-radius:var(--r-button) var(--r-button) 0 0;background:none;font-weight:700;cursor:pointer}
+.tabs button:hover{background:var(--bg-2)}
+.tabs [aria-pressed=true],.tabs [aria-pressed=true]:hover{background:var(--ink);color:var(--bg)}
+.tabs button:focus-visible{outline-offset:-4px}
+.table{width:100%;border-collapse:collapse}
+.table th{padding:8px 12px 6px 0;text-align:left;font-size:15px;font-weight:700;border-bottom:3px solid var(--line)}
+.table td{padding:13px 12px 10px 0;border-bottom:2px solid var(--line)}
+.table td:first-child{font-weight:900}
+.table .end{text-align:right;padding-right:0}
+.panel{padding:clamp(18px,2.4vw,28px);border:2px solid var(--line);border-radius:var(--r-card);background:var(--field);color:var(--ink);box-shadow:7px 7px 0 var(--shadow)}
+.toast{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding:13px 18px 10px;border-radius:var(--r-button);background:var(--block);color:var(--on-block);font-weight:700}
+.toast button{border:0;padding:0;background:none;color:var(--yellow);font-weight:900;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.face{display:block;width:72px;height:72px;object-fit:cover;object-position:50% 60%;border-radius:50%;background:var(--sky)}
+
 @media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr)}.hero>div{padding-right:16px}.site-header a{display:none}}
 @media(max-width:520px){.bars div{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.bars u{grid-column:1/-1;grid-row:2}.actions .btn{flex:1 1 auto}}
+@media(max-width:620px){
+  .table.cards-s,.table.cards-s tbody{display:block}.table.cards-s thead{display:none}
+  .table.cards-s tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;border-bottom:2px solid var(--line)}
+  .table.cards-s td{padding:0;border:0}
+  .table.cards-s .end{grid-area:1/2}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
