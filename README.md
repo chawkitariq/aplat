@@ -54,3 +54,9 @@ Varier les âges, les peaux et les allures. Ne pas dessiner une personne réelle
 - [ ] `node scripts/check.mjs` rend 0.
 - [ ] Vu en clair, en sombre, sur ordinateur et à 390 px de large, sans débordement.
 - [ ] Le premier écran a son dessin, et un seul élément géant.
+
+## Licence
+
+[MIT No Attribution](LICENSE) (MIT-0), code et illustrations compris : tu peux tout utiliser, modifier et vendre, sans citer la source.
+
+Les polices Overpass, Courier Prime et Doto ne sont pas incluses. Elles viennent de Google Fonts et gardent leur propre licence.
