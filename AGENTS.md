@@ -1,8 +1,9 @@
 # Aplat
 
-Système de design autonome. Les règles sont dans `README.md`, les valeurs et composants dans `aplat.css`.
+Standalone design system. Rules are in `README.md`, values and components in `aplat.css`.
 
-- Une valeur n'existe qu'à un endroit : `aplat.css`. Une page n'invente pas de couleur ; seuls les SVG ont quelques teintes voisines.
-- Un nouveau composant entre dans `aplat.css` et dans `index.html`, dans les deux thèmes.
-- Aucun nom de personne, de client ou de compte dans ce dépôt, hors `LICENSE`.
-- Terminé quand `node scripts/check.mjs` rend 0 et que la page a été vue.
+- The whole project is in English: text, file names, classes, variables, comments and commits.
+- A value exists in one place only: `aplat.css`. A page never adds a colour; only SVGs use a few neighbouring tints.
+- A new component goes into `aplat.css` and `index.html`, in both themes.
+- No name of a person, client or account in this repository, except in `LICENSE`.
+- Done when `node scripts/check.mjs` exits with 0 and the page has been looked at.

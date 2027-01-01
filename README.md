@@ -1,62 +1,62 @@
 # Aplat
 
-Un style graphique pour le web : grands aplats de couleur, titres très gras, personnages géométriques aux gros yeux. Vif, net, un peu drôle. Sans dégradé ni flou.
+A graphic style for the web: large flat colours, very bold titles, geometric characters with big eyes. Lively, crisp, a little funny. No gradients, no blur. *Aplat* is the French word for a flat area of colour.
 
-Ouvre `index.html` pour tout voir, et `exemples/atelier.html` pour un site complet.
+Open `index.html` to see everything, and `examples/workshop.html` for a complete site.
 
-## Utiliser
+## Use it
 
 ```html
 <link rel="stylesheet" href="aplat.css">
-<script src="regard.js"></script> <!-- facultatif : les yeux suivent la souris -->
+<script src="eyes.js" defer></script> <!-- optional: eyes follow the pointer -->
 ```
 
-Copie `aplat.css` dans le projet. Thème clair ou sombre selon l'appareil, ou forcé avec `data-theme="light"` ou `"dark"` sur `<html>`. Les polices viennent de Google Fonts ; héberge-les toi-même si le site ne doit rien charger de l'extérieur.
+Copy `aplat.css` into your project. The theme follows the device, or is forced with `data-theme="light"` or `"dark"` on `<html>`. Fonts load from Google Fonts; host them yourself if the site must not load anything from outside.
 
-| Fichier | Rôle |
+| File | Role |
 |---|---|
-| `aplat.css` | Seule source des couleurs, polices, formes et composants |
-| `illustrations/` | Six dessins réutilisables, et modèles pour les suivants |
-| `regard.js` | Le mouvement des yeux, pour un SVG écrit dans la page |
-| `scripts/check.mjs` | Contrastes et couleurs hors palette |
+| `aplat.css` | Single source of colours, fonts, shapes and components |
+| `illustrations/` | Six reusable drawings, and models for the next ones |
+| `eyes.js` | Eye movement, for an SVG written inline in the page |
+| `scripts/check.mjs` | Contrasts, and colours outside the palette |
 
-## Composer une page
+## Compose a page
 
-- **Le dessin porte la page.** Un grand dessin dans le premier écran, sinon le style devient banal.
-- **Des bandes pleine largeur** : `fond`, `fond-2`, puis au moins un grand `bloc` indigo.
-- **Un seul élément géant par écran** : un chiffre ou un titre. Le reste est calme.
-- **Le rouge `action` est réservé** à l'action principale et à de petites touches dans les dessins.
-- **Les pastels** ne servent qu'aux cartes et aux fonds de dessin, toujours avec le texte `sur-pastel`.
-- **Les formes** : petits arrondis (3 à 5 px), filets de 2 px, ombre décalée de 7 px sans flou.
+- **The drawing carries the page.** One large drawing on the first screen; without it the style turns ordinary.
+- **Full-width bands**: `bg`, `bg-2`, then at least one large indigo `block`.
+- **One giant element per screen**: a figure or a title. Everything else stays calm.
+- **The `action` red is reserved** for the primary action and for small touches in drawings.
+- **Pastels** are only for cards and drawing backgrounds, always with `on-pastel` text.
+- **Shapes**: small radii (3 to 5 px), 2 px rules, a 7 px offset shadow with no blur.
 
-## Dessiner
+## Draw
 
-Tout est en SVG, en formes simples, avec les couleurs de la palette et quelques teintes voisines pour la peau, le métal et les ombres.
+Everything is SVG, built from simple shapes, with the palette colours and a few neighbouring tints for skin, metal and shadows.
 
-1. **Fond** `ciel`, avec un pan plus foncé à droite (`#a6d3e2`) et deux reflets blancs obliques à 28 %.
-2. **Silhouette** de face, coupée par le bas du cadre, qui remplit presque toute la hauteur. Ni contour général, ni dégradé.
-3. **Lumière à gauche** : chaque volume a sa couleur de base et une seule ombre franche, sur son côté droit.
-4. **Yeux** : cercle blanc, pupille indigo deux fois plus petite. Ils sont trop grands, c'est voulu. Classe `pu` sur la pupille pour `regard.js`.
-5. **Bouche** : un trait court. L'expression vient surtout des sourcils et des paupières.
-6. **Un accessoire** dit qui est le personnage : cravate, monocle, clé, pile de papiers. Une touche rouge ou jaune y attire l'œil.
+1. **Background** in `sky`, with a darker plane on the right (`#a6d3e2`) and two slanted white reflections at 28%.
+2. **Figure** facing us, cropped by the bottom of the frame, filling almost the full height. No overall outline, no gradient.
+3. **Light from the left**: each volume has its base colour and a single hard shadow on its right side.
+4. **Eyes**: a white circle and an indigo pupil half its size. They are too big on purpose. Put the class `pu` on the pupil for `eyes.js`.
+5. **Mouth**: one short line. Expression comes mostly from eyebrows and eyelids.
+6. **One accessory** says who the character is: a tie, a monocle, a wrench, a pile of papers. A touch of red or yellow draws the eye to it.
 
-Varier les âges, les peaux et les allures. Ne pas dessiner une personne réelle sans son accord.
+Vary ages, skin tones and looks. Do not draw a real person without their consent.
 
-## À éviter
+## Avoid
 
-- Dégradés, flous, verre dépoli, ombres douces, émojis à la place des dessins.
-- Une page sans personnage ni objet dessiné.
-- `repere` pour du texte : il n'est pas assez contrasté. Une erreur s'écrit en `alerte`.
-- Un sujet grave ou très haut de gamme : la palette est trop joyeuse.
+- Gradients, blur, frosted glass, soft shadows, emoji in place of drawings.
+- A page with no drawn character or object.
+- `marker` for text: its contrast is too low. Write errors in `error`.
+- A serious or very high-end subject: the palette is too cheerful.
 
-## Avant de livrer
+## Before you ship
 
-- [ ] `node scripts/check.mjs` rend 0.
-- [ ] Vu en clair, en sombre, sur ordinateur et à 390 px de large, sans débordement.
-- [ ] Le premier écran a son dessin, et un seul élément géant.
+- [ ] `node scripts/check.mjs` exits with 0.
+- [ ] Seen in light and dark, on desktop and at 390 px wide, with no overflow.
+- [ ] The first screen has its drawing, and only one giant element.
 
 ## Licence
 
-[MIT No Attribution](LICENSE) (MIT-0), code et illustrations compris : tu peux tout utiliser, modifier et vendre, sans citer la source.
+[MIT No Attribution](LICENSE) (MIT-0), code and illustrations included: use, modify and sell anything, no credit required.
 
-Les polices Overpass, Courier Prime et Doto ne sont pas incluses. Elles viennent de Google Fonts et gardent leur propre licence.
+The Overpass, Courier Prime and Doto fonts are not included. They come from Google Fonts and keep their own licence.

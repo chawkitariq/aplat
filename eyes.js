@@ -1,4 +1,4 @@
-/* Les yeux suivent la souris : chaque pupille d'un SVG écrit dans la page porte la classe « pu ». */
+/* Eyes follow the pointer: every pupil of an inline SVG has the class "pu". */
 addEventListener('pointermove',e=>{
   for(const p of document.querySelectorAll('svg .pu')){
     p.removeAttribute('transform');

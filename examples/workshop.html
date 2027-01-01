@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sprocket</title>
+<meta name="claude:search" content="Example website of an imaginary bike repair workshop: estimate a repair, see when parts wear out and pick a time slot. Pink, indigo and yellow flat colours, geometric characters.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f1b63'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23ffd447' stroke-width='4'/%3E%3C/svg%3E">
+<link href="../aplat.css" rel="stylesheet">
+<style>
+/* Only for this page; everything else comes from aplat.css */
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start;margin-top:30px}
+.week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:30px 0 24px}
+.week h3{font-size:19px;padding-bottom:10px;border-bottom:4px solid var(--line);margin-bottom:10px}
+.week .choices{display:grid}
+@media(max-width:800px){.two,.week{grid-template-columns:minmax(0,1fr)}.week .choices{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="block site-header"><div class="container"><strong>Sprocket</strong><a href="#estimate">Estimate</a><a href="#wear">Wear</a><a href="#slots">Book</a><span class="led">9 AM - 7 PM</span></div></header>
+<main>
+<section class="hero">
+  <div><h1>Is your bike making a weird noise?</h1><p>We listen, we fix it, you ride home. Often the same day, always with a price agreed first.</p><div class="actions"><a class="btn primary" href="#estimate">Estimate my repair</a><a class="btn" href="#slots">Pick a time slot</a></div></div>
+  <svg viewBox="0 0 720 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A mechanic holds a wrench behind a red bike with a dog in its basket">
+    <path d="M470 0h250v560H400z" fill="#a6d3e2"/><path d="M60 0h90L0 330V130zM190 0h34L0 480v-76z" fill="#fff" opacity=".28"/>
+    <g stroke="#1f1b63" stroke-width="5" fill="none"><path d="M30 84h230"/><path d="M70 84v34M130 84v26"/></g><circle cx="70" cy="146" r="28" fill="none" stroke="#4a43b5" stroke-width="11"/><path d="M124 110h12v76h-12z" fill="#d9281e"/><circle cx="130" cy="188" r="13" fill="#d9281e"/>
+    <path d="M222 560V330q0-76 76-80h86q76 4 76 80v230z" fill="#ffd447"/><path d="M394 251q66 8 66 79v230h-52z" fill="#e0ad1c"/>
+    <path d="M272 250h26v92h88v-92h26v310H272z" fill="#1f1b63"/><path d="M386 342h26v218h-34z" fill="#120f45"/>
+    <path d="M316 212h50v44q-25 24-50 0z" fill="#8a4f38"/>
+    <ellipse cx="341" cy="150" rx="66" ry="76" fill="#b06b4b"/><path d="M362 78q45 14 45 72t-45 73q20-30 20-73t-20-72z" fill="#945437"/>
+    <circle cx="404" cy="62" r="34" fill="#2c1a2e"/><path d="M272 150q-10-92 70-92 78 0 68 92-16-52-58-54-24 30-80 54z" fill="#2c1a2e"/><path d="M276 112q62-46 130 0l2-20q-66-44-130 0z" fill="#d9281e"/>
+    <circle cx="317" cy="154" r="17" fill="#fff"/><circle class="pu" cx="317" cy="154" r="8.5" fill="#1f1b63"/><circle cx="369" cy="154" r="17" fill="#fff"/><circle class="pu" cx="369" cy="154" r="8.5" fill="#1f1b63"/>
+    <path d="M320 192q22 18 44 0" fill="none" stroke="#54261a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M238 320q-62-20-54-112" fill="none" stroke="#ffd447" stroke-width="44" stroke-linecap="round"/><circle cx="184" cy="196" r="25" fill="#b06b4b"/><path d="M176 212V112h18v100z" fill="#7d8fb3"/><path d="M185 64a30 30 0 0 1 13 57h-26a30 30 0 0 1-3-53v30h22V65z" fill="#a9b9d8"/>
+    <ellipse cx="360" cy="540" rx="300" ry="12" fill="#1f1b6344"/>
+    <g fill="none" stroke="#1f1b63"><circle cx="168" cy="430" r="102" stroke-width="15"/><circle cx="548" cy="430" r="102" stroke-width="15"/><g stroke-width="2.5"><path d="M168 328v204M66 430h204M96 358l144 144M240 358L96 502M548 328v204M446 430h204M476 358l144 144M620 358L476 502"/></g></g>
+    <g fill="none" stroke="#d9281e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"><path d="M168 430l106-146h206L330 436H168M330 436l-56-152-12-34M470 244l20 70 58 116"/></g><path d="M274 276h206" stroke="#ff7a6c" stroke-width="5"/>
+    <path d="M214 240q50-18 96 0-10 18-50 16-40 0-46-16z" fill="#1f1b63"/><path d="M470 244l-6-34h58q26 2 22 30" fill="none" stroke="#1f1b63" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="330" cy="436" r="32" fill="#ffd447" stroke="#1f1b63" stroke-width="7"/><path d="M330 436l36 58M346 498h44" stroke="#a9b9d8" stroke-width="10" stroke-linecap="round"/><circle cx="168" cy="430" r="15" fill="#ffd447"/><circle cx="548" cy="430" r="12" fill="#ffd447"/>
+    <path d="M548 244q-6-72 46-72t48 72z" fill="#fffaf0"/><path d="M546 152q-22 6-20 54 24 4 32-34zM642 152q22 6 20 54-24 4-32-34z" fill="#8a4f38"/><path d="M548 182q0-48 46-48t46 48q0 46-46 46t-46-46z" fill="#fffaf0"/><path d="M604 135q36 6 36 47 0 20-10 31-22-12-22-38z" fill="#d99370"/>
+    <circle cx="577" cy="176" r="11" fill="#fff" stroke="#1f1b63" stroke-width="2"/><circle class="pu" cx="577" cy="176" r="6" fill="#1f1b63"/><circle cx="613" cy="176" r="11" fill="#fff"/><circle class="pu" cx="613" cy="176" r="6" fill="#1f1b63"/><ellipse cx="595" cy="196" rx="11" ry="8" fill="#1f1b63"/><path d="M588 210h16v14q-8 9-16 0z" fill="#f08aa4"/>
+    <path d="M526 236h136l-14 84H540z" fill="#ff8a5c"/><path d="M630 236h32l-14 84h-26z" fill="#e26c40"/><path d="M526 236h136M531 264h126M536 292h116" stroke="#1f1b63" stroke-width="5"/>
+  </svg>
+</section>
+
+<section class="band"><div class="container"><h2>Four repairs, nine bikes out of ten saved*</h2><div class="cards" id="cards" style="margin-top:32px"></div><p class="note" style="margin-top:20px">*Figure, prices and durations made up for this example.</p></div></section>
+
+<section class="band band-alt" id="estimate"><div class="container">
+  <h2>How much will it cost?</h2>
+  <div class="two"><div id="opts"></div>
+    <div class="card feature" aria-live="polite"><strong>Estimate</strong><div class="giant" id="tot"></div><dl class="details"><div><dt>Workshop time</dt><dd class="data" id="time"></dd></div><div><dt>Bike ready</dt><dd class="data" id="back"></dd></div></dl><a class="btn primary" href="#slots" style="align-self:flex-start">Pick a time slot</a></div>
+  </div>
+</div></section>
+
+<section class="block band" id="wear"><div class="container">
+  <h2>When will you be back?</h2>
+  <label for="km" style="display:block;margin-top:24px;font-weight:700">I ride <span id="kmv"></span> a week<input type="range" id="km" min="10" max="250" step="10" value="60"></label>
+  <div class="bars" style="margin-top:22px" id="wearbars"></div><p class="note" style="margin-top:20px">Lifespans are examples. Real wear depends on terrain, weather and maintenance.</p>
+</div></section>
+
+<section class="band" id="slots"><div class="container">
+  <h2>Drop off your bike this week</h2><div class="week" id="week"></div>
+  <div class="actions"><button class="btn primary" id="book">Book</button><p id="msg" role="status" style="font-weight:700"></p></div>
+</div></section>
+</main>
+<footer class="block site-footer"><div class="container"><strong>Sprocket, an imaginary workshop</strong><span>Example page: no booking is sent.</span></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),I='#1f1b63';
+const C=[["Puncture","New inner tube, tyre checked.",15,"",`<circle cx="100" cy="150" r="88" fill="none" stroke="${I}" stroke-width="26"/><circle cx="100" cy="150" r="70" fill="none" stroke="#a9b9d8" stroke-width="7"/><path d="M38 60l26 30" stroke="#a9b9d8" stroke-width="7"/><circle cx="35" cy="56" r="12" fill="#d9281e"/>`],
+["Brakes","Pads, cables and adjustment.",35,"sky",`<circle cx="100" cy="92" r="62" fill="#a9b9d8"/><path d="M100 30a62 62 0 0 1 0 124q26-26 26-62t-26-62z" fill="#7d8fb3"/><circle cx="100" cy="92" r="24" fill="${I}"/><g fill="${I}"><circle cx="100" cy="46" r="5"/><circle cx="140" cy="69" r="5"/><circle cx="140" cy="115" r="5"/><circle cx="100" cy="138" r="5"/><circle cx="60" cy="115" r="5"/><circle cx="60" cy="69" r="5"/></g><path d="M134 34h40v60h-40z" fill="#d9281e"/>`],
+["Drivetrain","Chain, cassette and derailleur.",60,"peach",`<circle cx="74" cy="92" r="46" fill="#ffd447" stroke="${I}" stroke-width="18" stroke-dasharray="13 11"/><circle cx="74" cy="92" r="42" fill="#ffd447"/><circle cx="74" cy="92" r="15" fill="${I}"/><circle cx="156" cy="102" r="20" fill="#d9281e"/><circle cx="156" cy="102" r="7" fill="${I}"/><path d="M74 38l82 40M74 146l82-20" stroke="${I}" stroke-width="7" stroke-dasharray="11 4"/>`],
+["Full service","The whole bike, from bars to hubs.",80,"lilac",`<path d="M88 70h24v90H88z" fill="#d9281e"/><path d="M102 70h10v90h-10z" fill="#a81a12"/><path d="M100 14a38 38 0 0 1 18 70H82a38 38 0 0 1-8-62v36h40V17z" fill="#7d8fb3"/><path d="M34 120h32v40H34zM136 110h34v50h-34z" fill="${I}"/><path d="M42 90h16v30H42z" fill="#ff8a5c"/><path d="M146 84h14v26h-14z" fill="#ffd447"/>`]];
+$('cards').innerHTML=C.map(c=>`<article class="card ${c[3]}"><svg viewBox="0 0 200 150" height="150" aria-hidden="true">${c[4]}</svg><h3>${c[0]}</h3><p>${c[1]}</p><span class="price">€${c[2]}</span></article>`).join('');
+const O=[["Puncture","One wheel",15,20,1],["Brake adjustment","Front and rear",20,25,1],["New brake pads","One pair",18,15,0],["New chain","Fitting included",35,20,0],["Bent wheel","Truing",25,40,0],["Full wash","It needs one",20,30,0]];
+$('opts').innerHTML=O.map((o,i)=>`<label class="row" for="o${i}"><input type="checkbox" id="o${i}"${o[4]?' checked':''}><span>${o[0]}<small>${o[1]}</small></span><span class="data">€${o[2]}</span></label>`).join('');
+function sum(){const s=O.filter((o,i)=>$('o'+i).checked),t=s.reduce((a,o)=>a+o[3],0);$('tot').textContent='€'+s.reduce((a,o)=>a+o[2],0);$('time').textContent=t<60?t+' min':Math.floor(t/60)+'h '+String(t%60).padStart(2,'0');$('back').textContent=!t?'Nothing to do':t<=60?'Same day':'Next day'}
+$('opts').onchange=sum;sum();
+function wear(){const k=+$('km').value;$('kmv').textContent=k+' km';$('wearbars').innerHTML=[["Brake pads",2000],["Chain",3000],["Tyres",5000]].map(([n,l])=>{const w=l/k,m=Math.round(w/4.345);return `<div><span>${n}</span><u style="width:${Math.min(100,w/104*100)}%"></u><b>${w<9?Math.round(w)+' weeks':m<24?m+' months':'2 years or more'}</b></div>`}).join('')}
+$('km').oninput=wear;wear();
+const H=["9 am","1 pm","5 pm"],full=["0-0","1-1","3-0","3-2"];let pick="2-0";const D=["Monday","Tuesday","Wednesday","Thursday","Friday"];
+$('week').innerHTML=D.map((d,i)=>`<section><h3>${d}</h3><div class="choices">${H.map((h,j)=>{const k=i+'-'+j;return `<button data-k="${k}" aria-label="${d} ${h}" aria-pressed="${k===pick}"${full.includes(k)?' disabled':''}>${h}</button>`}).join('')}</div></section>`).join('');
+const say=m=>{const [i,j]=pick.split('-');$('msg').textContent=m+D[i]+' at '+H[j]};say('Selected: ');
+$('week').onclick=e=>{const b=e.target.closest('button');if(!b)return;pick=b.dataset.k;for(const x of $('week').querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);say('Selected: ')};
+$('book').onclick=()=>say('Example, nothing is sent: ');
+}
+</script>
+<script src="../eyes.js"></script>
+</body>
+</html>
