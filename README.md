@@ -2,6 +2,8 @@
 
 A graphic style for the web: large flat colours, very bold titles, geometric characters with big eyes. Lively, crisp, a little funny. No gradients, no blur. *Aplat* is the French word for a flat area of colour.
 
+[![Example website made with Aplat: a bike repair workshop with a mechanic, a red bike and a dog in its basket, above four pastel cards](docs/preview.png)](examples/workshop.html)
+
 Open `index.html` to see everything, and `examples/workshop.html` for a complete site.
 
 ## Use it
