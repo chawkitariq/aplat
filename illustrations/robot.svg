@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220">
+<path d="M0 0h200v220H0z" fill="#bfe3ee"/>
+<path d="M130 0h70v220h-20z" fill="#a6d3e2"/>
+<path d="M35 220v-38q0-26 30-26h70q30 0 30 26v38z" fill="#7d8fb3"/>
+<path d="M118 156h17q30 0 30 26v38h-34z" fill="#5f6f95"/>
+<path d="M92 156h16l-4 12 8 40-12 12-12-12 8-40z" fill="#d9281e"/>
+<path d="M100 58V38" stroke="#5f6f95" stroke-width="5"/>
+<circle cx="100" cy="34" r="8" fill="#d9281e"/>
+<rect x="48" y="58" width="104" height="88" rx="18" fill="#a9b9d8"/>
+<path d="M128 58h6q18 0 18 18v52q0 18-18 18h-6z" fill="#8497bd"/>
+<rect x="58" y="72" width="76" height="42" rx="12" fill="#1f1b63"/>
+<circle cx="80" cy="93" r="13" fill="#fff"/>
+<circle class="pu" cx="80" cy="93" r="6.5" fill="#1f1b63"/>
+<circle cx="113" cy="93" r="13" fill="#fff"/>
+<circle class="pu" cx="113" cy="93" r="6.5" fill="#1f1b63"/>
+<path d="M80 130h34" stroke="#1f1b63" stroke-width="5" stroke-linecap="round"/>
+<path d="M14 0h30L0 110V34zM62 0h12L0 186v-32z" fill="#fff" opacity=".28"/>
+</svg>

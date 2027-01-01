@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Une mécanicienne tient une clé derrière un vélo rouge, avec un chien dans le panier">
+    <path d="M470 0h250v560H400z" fill="#a6d3e2"/><path d="M60 0h90L0 330V130zM190 0h34L0 480v-76z" fill="#fff" opacity=".28"/>
+    <g stroke="#1f1b63" stroke-width="5" fill="none"><path d="M30 84h230"/><path d="M70 84v34M130 84v26"/></g><circle cx="70" cy="146" r="28" fill="none" stroke="#4a43b5" stroke-width="11"/><path d="M124 110h12v76h-12z" fill="#d9281e"/><circle cx="130" cy="188" r="13" fill="#d9281e"/>
+    <path d="M222 560V330q0-76 76-80h86q76 4 76 80v230z" fill="#ffd447"/><path d="M394 251q66 8 66 79v230h-52z" fill="#e0ad1c"/>
+    <path d="M272 250h26v92h88v-92h26v310H272z" fill="#1f1b63"/><path d="M386 342h26v218h-34z" fill="#120f45"/>
+    <path d="M316 212h50v44q-25 24-50 0z" fill="#8a4f38"/>
+    <ellipse cx="341" cy="150" rx="66" ry="76" fill="#b06b4b"/><path d="M362 78q45 14 45 72t-45 73q20-30 20-73t-20-72z" fill="#945437"/>
+    <circle cx="404" cy="62" r="34" fill="#2c1a2e"/><path d="M272 150q-10-92 70-92 78 0 68 92-16-52-58-54-24 30-80 54z" fill="#2c1a2e"/><path d="M276 112q62-46 130 0l2-20q-66-44-130 0z" fill="#d9281e"/>
+    <circle cx="317" cy="154" r="17" fill="#fff"/><circle class="pu" cx="317" cy="154" r="8.5" fill="#1f1b63"/><circle cx="369" cy="154" r="17" fill="#fff"/><circle class="pu" cx="369" cy="154" r="8.5" fill="#1f1b63"/>
+    <path d="M320 192q22 18 44 0" fill="none" stroke="#54261a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M238 320q-62-20-54-112" fill="none" stroke="#ffd447" stroke-width="44" stroke-linecap="round"/><circle cx="184" cy="196" r="25" fill="#b06b4b"/><path d="M176 212V112h18v100z" fill="#7d8fb3"/><path d="M185 64a30 30 0 0 1 13 57h-26a30 30 0 0 1-3-53v30h22V65z" fill="#a9b9d8"/>
+    <ellipse cx="360" cy="540" rx="300" ry="12" fill="#1f1b6344"/>
+    <g fill="none" stroke="#1f1b63"><circle cx="168" cy="430" r="102" stroke-width="15"/><circle cx="548" cy="430" r="102" stroke-width="15"/><g stroke-width="2.5"><path d="M168 328v204M66 430h204M96 358l144 144M240 358L96 502M548 328v204M446 430h204M476 358l144 144M620 358L476 502"/></g></g>
+    <g fill="none" stroke="#d9281e" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"><path d="M168 430l106-146h206L330 436H168M330 436l-56-152-12-34M470 244l20 70 58 116"/></g><path d="M274 276h206" stroke="#ff7a6c" stroke-width="5"/>
+    <path d="M214 240q50-18 96 0-10 18-50 16-40 0-46-16z" fill="#1f1b63"/><path d="M470 244l-6-34h58q26 2 22 30" fill="none" stroke="#1f1b63" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="330" cy="436" r="32" fill="#ffd447" stroke="#1f1b63" stroke-width="7"/><path d="M330 436l36 58M346 498h44" stroke="#a9b9d8" stroke-width="10" stroke-linecap="round"/><circle cx="168" cy="430" r="15" fill="#ffd447"/><circle cx="548" cy="430" r="12" fill="#ffd447"/>
+    <path d="M548 244q-6-72 46-72t48 72z" fill="#fffaf0"/><path d="M546 152q-22 6-20 54 24 4 32-34zM642 152q22 6 20 54-24 4-32-34z" fill="#8a4f38"/><path d="M548 182q0-48 46-48t46 48q0 46-46 46t-46-46z" fill="#fffaf0"/><path d="M604 135q36 6 36 47 0 20-10 31-22-12-22-38z" fill="#d99370"/>
+    <circle cx="577" cy="176" r="11" fill="#fff" stroke="#1f1b63" stroke-width="2"/><circle class="pu" cx="577" cy="176" r="6" fill="#1f1b63"/><circle cx="613" cy="176" r="11" fill="#fff"/><circle class="pu" cx="613" cy="176" r="6" fill="#1f1b63"/><ellipse cx="595" cy="196" rx="11" ry="8" fill="#1f1b63"/><path d="M588 210h16v14q-8 9-16 0z" fill="#f08aa4"/>
+    <path d="M526 236h136l-14 84H540z" fill="#ff8a5c"/><path d="M630 236h32l-14 84h-26z" fill="#e26c40"/><path d="M526 236h136M531 264h126M536 292h116" stroke="#1f1b63" stroke-width="5"/>
+  </svg>

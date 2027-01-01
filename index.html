@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aplat</title>
+<link href="aplat.css" rel="stylesheet">
+<style>
+.tete{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:26px solid var(--bloc)}
+.tete img{display:block;width:100%}
+.nuancier{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:28px}
+.nuancier div{min-height:120px;padding:14px;border:2px solid var(--trait);border-radius:var(--r-carte);display:flex;flex-direction:column;justify-content:flex-end;font-weight:700}
+.pile{display:grid;gap:22px;margin-top:28px}
+.deux{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,64px);margin-top:28px;align-items:start}
+h3.t{margin-bottom:14px}
+@media(max-width:800px){.deux{grid-template-columns:minmax(0,1fr)}.tete{grid-template-columns:repeat(3,minmax(0,1fr))}.tete img:nth-child(n+4){display:none}}
+</style>
+</head>
+<body>
+<header class="bloc entete"><div class="cadre"><strong>Aplat</strong><a href="#couleurs">Couleurs</a><a href="#elements">Éléments</a><a href="exemples/atelier.html">Exemple complet</a></div></header>
+<main>
+<div class="tete"><img src="illustrations/robot.svg" alt="Robot en cravate"><img src="illustrations/planete.svg" alt="Planète à un œil"><img src="illustrations/jeune.svg" alt="Jeune fatigué derrière une pile de papiers"><img src="illustrations/cochon.svg" alt="Cochon à monocle"><img src="illustrations/archiviste.svg" alt="Archiviste à lunettes rouges"></div>
+<section class="bande"><div class="cadre"><h1>Des aplats, des gros titres, des gros yeux</h1><p style="margin-top:20px;font-size:19px">Tous les éléments du style sur une page. Les règles sont dans README.md, les valeurs dans aplat.css.</p></div></section>
+
+<section class="bande bande-2" id="couleurs"><div class="cadre"><h2>Couleurs</h2><div class="nuancier" id="nu"></div></div></section>
+
+<section class="bande"><div class="cadre"><h2>Typographie</h2><div class="pile">
+  <div class="geant">142&nbsp;€</div><p class="note">Overpass 900, serré : un seul chiffre géant par écran.</p>
+  <h3>Un titre de carte en Overpass 900</h3><p>Le texte courant est en Overpass 400, à 17 px, sur 60 caractères au plus. Il reste calme pour laisser crier les titres.</p>
+  <div><span class="donnee">45 min, 3 h 23, 01/01</span><p class="note">Courier Prime 700 : les données et les valeurs saisies.</p></div><div><span class="led">9 H - 19 H</span></div><p class="note">L'afficheur est un accessoire : un seul par page, pour une heure ou un compteur.</p>
+</div></div></section>
+
+<section class="bande bande-2" id="elements"><div class="cadre"><h2>Éléments</h2><div class="deux">
+  <div class="pile" style="margin:0">
+    <div><h3 class="t">Actions</h3><div class="actions"><button class="btn fort">Action principale</button><button class="btn">Action secondaire</button></div></div>
+    <div><h3 class="t">Choix</h3><div class="choix" id="ch"><button aria-pressed="false">Matin</button><button aria-pressed="true">Midi</button><button aria-pressed="false">Soir</button><button disabled>Complet</button></div></div>
+    <div><h3 class="t">Étiquette</h3><span class="etiquette">Nouveau</span></div>
+  </div>
+  <div class="pile" style="margin:0">
+    <label class="champ" for="a">Texte<input id="a" value="Valeur saisie"></label>
+    <label class="champ" for="b">Liste<select id="b"><option>Premier choix</option><option>Deuxième choix</option></select></label>
+    <p class="erreur">Message d'erreur : dis quoi corriger.</p>
+    <label class="champ" for="c">Curseur<input type="range" id="c" value="40"></label>
+    <div><label class="ligne" for="d"><input type="checkbox" id="d" checked><span>Ligne cochée<small>Précision courte</small></span><span class="donnee">15&nbsp;€</span></label><label class="ligne" for="e"><input type="checkbox" id="e"><span>Ligne libre<small>Précision courte</small></span><span class="donnee">20&nbsp;€</span></label></div>
+  </div>
+</div></div></section>
+
+<section class="bande"><div class="cadre"><h2>Cartes</h2><div class="cartes" style="margin-top:28px">
+  <article class="carte"><h3>Jaune doux</h3><p>Carte par défaut.</p><span class="prix">15&nbsp;€</span></article>
+  <article class="carte ciel"><h3>Ciel</h3><p>Aussi le fond des dessins.</p><span class="prix">35&nbsp;€</span></article>
+  <article class="carte peche"><h3>Pêche</h3><p>Une couleur par carte.</p><span class="prix">60&nbsp;€</span></article>
+  <article class="carte lilas"><h3>Lilas</h3><p>Ombre nette, jamais floue.</p><span class="prix">80&nbsp;€</span></article>
+</div>
+<article class="carte forte" style="margin-top:28px;max-width:520px"><strong>Carte forte</strong><div class="geant">35&nbsp;€</div><dl class="detail"><div><dt>Le résultat de la page</dt><dd class="donnee">1 seul</dd></div><div><dt>Détail</dt><dd class="donnee">45 min</dd></div></dl></article></div></section>
+
+<section class="bloc bande"><div class="cadre"><h2>Barres</h2><div class="barres" style="margin-top:28px"><div><span>Première</span><u style="width:28%"></u><b>28</b></div><div><span>Deuxième</span><u style="width:54%"></u><b>54</b></div><div><span>Troisième</span><u style="width:100%"></u><b>100</b></div></div></div></section>
+</main>
+<footer class="bloc pied"><div class="cadre"><strong>Aplat</strong><span>Valeurs d'exemple</span></div></footer>
+<script>
+document.getElementById('nu').innerHTML=[['fond','encre'],['fond-2','encre'],['bloc','sur-bloc'],['action','sur-action'],['jaune','sur-pastel'],['jaune-doux','sur-pastel'],['ciel','sur-pastel'],['peche','sur-pastel'],['lilas','sur-pastel'],['violet','sur-action']].map(c=>`<div style="background:var(--${c[0]});color:var(--${c[1]})">--${c[0]}</div>`).join('');
+document.getElementById('ch').onclick=e=>{const b=e.target.closest('button');if(b)for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b)};
+</script>
+</body>
+</html>
