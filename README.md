@@ -67,6 +67,6 @@ Vary ages, skin tones and looks. Do not draw a real person without their consent
 
 ## Licence
 
-[MIT No Attribution](LICENSE) (MIT-0), code and illustrations included: use, modify and sell anything, no credit required.
+[MIT](LICENSE), code and illustrations included: use, modify and sell anything, as long as the copyright notice and the licence stay with the files you copy. Keep `LICENSE` next to them.
 
 The Overpass, Courier Prime and Doto fonts are not included. They come from Google Fonts and keep their own licence.
